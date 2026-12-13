@@ -2,13 +2,13 @@
   "name": "AFK Bot",
   "bot-account": {
     "username": "Slobot00",
-    "password": "",
+    "password": "67",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
-    "version": "",
+    "ip": "DoomCoreSmp.aternos.me:42553",
+    "port": 42553,
+    "version": "26.3",
     "try-creative": false
   },
   "position": {
